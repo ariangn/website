@@ -1,5 +1,11 @@
+---
+title: Aria Nakamura Nguyen
+---
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
 # Aria Nakamura Nguyen {#top}
-![picture of me!](assets/me.jpg)
+![picture of me!](public/assets/me.jpg)
 Hello! Thank you for visiting my site. 
 I am a software engineer looking for an opportunity to develop my career. 
 I enjoy meticulous design and thoughtful organization to bring about intuitive solutions. 
@@ -100,7 +106,7 @@ Team: 4 total
 **Overview:** Linked VSCode extension and Discord bot to improve code review and productivity. Created for Race System Solutions Hackathon in Tokyo, Japan, awarded **3rd place, Judges' Special Award**. 
 
 ### Resume {#resume}
-View [here](resume/Resume_Aria_Nguyen.pdf).
+View [here](public/resume/Resume_Aria_Nguyen.pdf).
 ### Contact {#contact}
 Please feel free to reach me!
 - [Email](arianakamura@gmail.com): arianakamura<span>@gmail</span>.com
